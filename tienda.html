@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Gaming | Productos</title>
+    <link rel="shortcut icon" href="Img/unnamed.ico" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand fw-bold text-uppercase" href="index.html">
+                    <i class="bi bi-controller text-primary me-2" aria-hidden="true"></i>Nexus Gaming
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuTienda" aria-controls="menuTienda" aria-expanded="false" aria-label="Alternar navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuTienda">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Nosotros.html">Nosotros</a></li>
+                        <li class="nav-item"><a class="nav-link active fw-bold" id="nav-productos" aria-current="page" href="tienda.html">Productos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Contactos.html">Contactos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias y Novedades</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <section class="text-center mb-4">
+            <h1 class="fw-bold text-uppercase">Nuestros Productos</h1>
+            <p class="lead text-muted">Explora nuestra selección de periféricos gaming y accesorios de preparación competitiva.</p>
+            <!-- Popover Informativo -->
+            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="popover" data-bs-placement="bottom" title="Información de Envío" data-bs-content="Envío gratuito en Lima por compras desde S/ 250.00. Despacho asegurado a provincias.">
+                <i class="bi bi-truck me-1"></i>Información de Envío
+            </button>
+        </section>
+
+        <!-- 2 Pestañas (Tabs) -->
+        <ul class="nav nav-tabs mb-4" id="productosTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active fw-semibold" id="tab-perifericos" data-bs-toggle="tab" data-bs-target="#panel-perifericos" type="button" role="tab">
+                    <i class="bi bi-keyboard text-primary me-1"></i>Periféricos y Mandos
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link fw-semibold" id="tab-audio" data-bs-toggle="tab" data-bs-target="#panel-audio" type="button" role="tab">
+                    <i class="bi bi-headset text-success me-1"></i>Audio y Combos Setup
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content" id="productosTabsContent">
+            <!-- TAB 1 -->
+            <div class="tab-pane fade show active" id="panel-perifericos" role="tabpanel">
+                <h2 class="h4 fw-bold mb-3">Categoría Periféricos Pro</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-md-4">
+                        <div class="card caja-contenido h-100">
+                            <img src="img/images (2).jpg" class="card-img-top card-img-producto img-fluid" alt="Kit Mecánico White RGB">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h3 class="h5 fw-bold">Kit Mecánico White RGB</h3>
+                                <p class="text-muted small flex-grow-1">Teclado 60% con switches táctiles/lineales y mouse ultraligero de 16,000 DPI.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                    <span class="fw-bold text-primary fs-5">S/ 320.00</span>
+                                    <div class="d-flex gap-1">
+                                        <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" title="Stock disponible · Garantía 12 meses">
+                                            <i class="bi bi-info-circle"></i>
+                                        </button>
+                                        <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProd1">Ficha</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <div class="card caja-contenido h-100">
+                            <img src="img/images (3).jpg" class="card-img-top card-img-producto img-fluid" alt="Mando Pro Edición Neón">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h3 class="h5 fw-bold">Mando Pro Edición Neón</h3>
+                                <p class="text-muted small flex-grow-1">Gatillos adaptativos, vibración háptica y conexión inalámbrica de baja latencia.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                    <span class="fw-bold text-primary fs-5">S/ 280.00</span>
+                                    <div class="d-flex gap-1">
+                                        <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" title="PC y Consola · Batería 20h">
+                                            <i class="bi bi-info-circle"></i>
+                                        </button>
+                                        <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProd2">Ficha</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <div class="card caja-contenido h-100">
+                            <img src="img/images (4).jpg" class="card-img-top card-img-producto img-fluid" alt="Headset Surround 7.1">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h3 class="h5 fw-bold">Headset Surround 7.1</h3>
+                                <p class="text-muted small flex-grow-1">Sonido posicional envolvente con almohadillas de espuma viscoelástica.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                    <span class="fw-bold text-primary fs-5">S/ 240.00</span>
+                                    <div class="d-flex gap-1">
+                                        <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" title="Audio 7.1 · Micrófono HD">
+                                            <i class="bi bi-info-circle"></i>
+                                        </button>
+                                        <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProd3">Ficha</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2 -->
+            <div class="tab-pane fade" id="panel-audio" role="tabpanel">
+                <h2 class="h4 fw-bold mb-3">Categoría Audio Esports y Combos</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-md-4">
+                        <div class="card caja-contenido h-100">
+                            <img src="img/images.jpg" class="card-img-top card-img-producto img-fluid" alt="Headset Pro Torneo">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h3 class="h5 fw-bold">Headset Pro Torneo</h3>
+                                <p class="text-muted small flex-grow-1">Diseñado para competencias presenciales con aislamiento acústico superior.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                    <span class="fw-bold text-primary fs-5">S/ 690.00</span>
+                                    <div class="d-flex gap-1">
+                                        <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" title="Edición Esports">
+                                            <i class="bi bi-info-circle"></i>
+                                        </button>
+                                        <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProd3">Ficha</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <div class="card caja-contenido h-100">
+                            <img src="img/images (1).jpg" class="card-img-top card-img-producto img-fluid" alt="Combo Competitivo Pro">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h3 class="h5 fw-bold">Combo Competitivo Pro</h3>
+                                <p class="text-muted small flex-grow-1">Teclado mecánico 60% y mouse ultraligero con 20% de descuento de temporada.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                    <span class="fw-bold text-primary fs-5">S/ 450.00</span>
+                                    <div class="d-flex gap-1">
+                                        <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" title="Incluye calibración">
+                                            <i class="bi bi-info-circle"></i>
+                                        </button>
+                                        <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProd1">Ficha</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <div class="card caja-contenido h-100">
+                            <img src="img/images (6).jpg" class="card-img-top card-img-producto img-fluid" alt="Calibración de Setup">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h3 class="h5 fw-bold">Calibración de Setup</h3>
+                                <p class="text-muted small flex-grow-1">Gestión de cables, ajuste de periféricos y prueba completa en tienda.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                    <span class="fw-bold text-primary fs-5">S/ 120.00</span>
+                                    <div class="d-flex gap-1">
+                                        <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" title="15% dto. este mes">
+                                            <i class="bi bi-info-circle"></i>
+                                        </button>
+                                        <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProd2">Ficha</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modales -->
+    <div class="modal fade" id="modalProd1" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">Ficha Técnica: Kit Mecánico White RGB</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body small">
+                    <p><strong>Teclado:</strong> Formato compacto 60%, retroiluminación RGB y cable USB-C desmontable.</p>
+                    <p class="mb-0"><strong>Mouse:</strong> Diseño ultraligero perforado con sensor óptico de hasta 16,000 DPI.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="Contactos.html" class="btn btn-primary">Cotizar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalProd2" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">Ficha Técnica: Mando Pro Edición Neón</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body small">
+                    <p class="mb-0">Control inalámbrico ergonómico con gatillos adaptativos, respuesta háptica y compatibilidad multiplataforma.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="Contactos.html" class="btn btn-primary">Cotizar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalProd3" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">Ficha Técnica: Headset Surround 7.1</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body small">
+                    <p class="mb-0">Audio envolvente 7.1 con almohadillas acolchadas de larga duración y micrófono con cancelación de ruido.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="Contactos.html" class="btn btn-primary">Cotizar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+            <small>Nexus Gaming Store — Equipando tu próxima victoria &copy; 2026</small>
+            <div class="social-links d-flex gap-3">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Nexus Gaming"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Canal de YouTube de Nexus Gaming"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="Repositorio en GitHub de Nexus Gaming"><i class="bi bi-github" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => new bootstrap.Tooltip(el));
+        document.querySelectorAll('[data-bs-toggle="popover"]').forEach(el => new bootstrap.Popover(el));
+    </script>
+</body>
+</html>

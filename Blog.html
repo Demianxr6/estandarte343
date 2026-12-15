@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Gaming | Blog</title>
+    <link rel="shortcut icon" href="img/unnamed.ico" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand fw-bold text-uppercase" href="index.html">
+                    <i class="bi bi-controller text-primary me-2" aria-hidden="true"></i>Nexus Gaming
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuBlog" aria-controls="menuBlog" aria-expanded="false" aria-label="Alternar navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuBlog">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Nosotros.html">Nosotros</a></li>
+                        <li class="nav-item"><a class="nav-link" href="tienda.html">Productos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Contactos.html">Contactos</a></li>
+                        <li class="nav-item"><a class="nav-link active fw-bold" id="nav-blog" aria-current="page" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias y Novedades</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <section class="text-center mb-5">
+            <h1 class="fw-bold text-uppercase">Nuestro Blog Gamer</h1>
+            <p class="lead text-muted">Guías de configuración, comparativas de hardware y consejos competitivos.</p>
+        </section>
+
+        <div class="row g-4">
+            <div class="col-12 col-lg-8">
+                <h2 class="h4 fw-bold mb-3">Últimas Entradas</h2>
+
+                <article class="card caja-contenido mb-4 overflow-hidden">
+                    <div class="row g-0">
+                        <div class="col-12 col-md-5">
+                            <img src="img/images (2).jpg" class="img-fluid h-100 w-100" style="object-fit: cover;" alt="Guía de periféricos y sensibilidad">
+                        </div>
+                        <div class="col-12 col-md-7">
+                            <div class="card-body">
+                                <h3 class="card-title h5 fw-bold">Cómo Configurar tu DPI y Sensibilidad</h3>
+                                <p class="card-text text-muted small">Una guía práctica sobre tasa de sondeo, precisión del puntero y ajuste ideal para shooters.</p>
+                                <p class="card-text"><small class="text-muted"><i class="bi bi-calendar3 me-1"></i>Publicado el 15 de Octubre, 2026</small></p>
+                                <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalBlog1">Leer Artículo Completo</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card caja-contenido mb-4 overflow-hidden">
+                    <div class="row g-0">
+                        <div class="col-12 col-md-5">
+                            <img src="img/images (4).jpg" class="img-fluid h-100 w-100" style="object-fit: cover;" alt="Audio posicional y headsets">
+                        </div>
+                        <div class="col-12 col-md-7">
+                            <div class="card-body">
+                                <h3 class="card-title h5 fw-bold">Audio Estéreo vs Surround 7.1: ¿Cuál Elegir?</h3>
+                                <p class="card-text text-muted small">Aprende a diferenciar el perfil de audio espacial y cómo influye en la detección de pasos.</p>
+                                <p class="card-text"><small class="text-muted"><i class="bi bi-calendar3 me-1"></i>Publicado el 1 de Noviembre, 2026</small></p>
+                                <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalBlog2">Leer Artículo Completo</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <aside class="col-12 col-lg-4">
+                <div class="caja-contenido p-4 mb-4">
+                    <h2 class="h5 fw-bold mb-3">Temas Frecuentes</h2>
+                    <div class="d-grid gap-2">
+                        <button type="button" class="btn btn-outline-secondary btn-sm text-start" data-bs-toggle="modal" data-bs-target="#modalBlog1">
+                            <i class="bi bi-mouse me-2"></i>Periféricos Competitivos (14 artículos)
+                        </button>
+                        <a href="tienda.html" class="btn btn-outline-secondary btn-sm text-start">
+                            <i class="bi bi-controller me-2"></i>Mandos y Setup (8 artículos)
+                        </a>
+                        <button type="button" class="btn btn-outline-secondary btn-sm text-start" data-bs-toggle="modal" data-bs-target="#modalBlog2">
+                            <i class="bi bi-headset me-2"></i>Audio Esports (21 artículos)
+                        </button>
+                    </div>
+                </div>
+
+                <div class="caja-contenido p-4">
+                    <h2 class="h5 fw-bold mb-2"><i class="bi bi-people-fill text-primary me-2"></i>Sobre Nuestro Equipo</h2>
+                    <p class="small text-muted mb-0">Somos un equipo de especialistas y jugadores dedicados a difundir buenas prácticas de hardware y setup gamer.</p>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <div class="modal fade" id="modalBlog1" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">Cómo Configurar tu DPI y Sensibilidad</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body small">
+                    <p class="mb-0">Mantén la aceleración de Windows desactivada y ajusta tu DPI entre 400 y 1600 con 1000 Hz de tasa de sondeo para una respuesta constante.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalBlog2" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">Audio Estéreo vs Surround 7.1: ¿Cuál Elegir?</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body small">
+                    <p class="mb-0">Usa estéreo limpio en shooters competitivos con audio espacial nativo y activa el surround 7.1 en campañas o juegos inmersivos.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+            <small>Nexus Gaming Store — Siempre cerca de ti &copy; 2026</small>
+            <div class="social-links d-flex gap-3">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Nexus Gaming"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Canal de YouTube de Nexus Gaming"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="Repositorio en GitHub de Nexus Gaming"><i class="bi bi-github" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
